@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>autoPeçasX — Autopeças em Brasília</title>
+<meta name="description" content="Loja de autopeças na Asa Norte, Brasília: encontre peças para o seu carro pelo modelo do veículo. Freios, suspensão, motor, óleos e fluidos. Compre online ou retire na loja.">
+<meta name="theme-color" content="#0c0c0e">
+<link rel="canonical" href="https://www.autopecasx.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="autoPeçasX">
+<meta property="og:title" content="autoPeçasX — Autopeças em Brasília">
+<meta property="og:description" content="Escolha o seu carro e veja as peças de freios, suspensão, motor, óleos e fluidos. Retire na loja da Asa Norte ou receba em casa.">
+<meta property="og:image" content="img/disco.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d21f2b'/%3E%3Ctext x='32' y='45' font-family='Arial' font-weight='900' font-size='38' text-anchor='middle' fill='white'%3EX%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json" id="ld-loja">
+{"@context":"https://schema.org","@type":"AutoPartsStore","name":"Duauto Autopeças — Asa Norte (autoPeçasX)",
+ "address":{"@type":"PostalAddress","streetAddress":"SCLRN 706, Bloco B, Loja 51","addressLocality":"Brasília","addressRegion":"DF","postalCode":"70740-512","addressCountry":"BR"},
+ "telephone":"+55-61-3962-2422","url":"https://www.autopecasx.com.br/","image":"https://www.autopecasx.com.br/img/disco.webp",
+ "hasMap":"https://maps.google.com/?cid=7034646684554303257","paymentAccepted":"Pix, Cartão de crédito, Boleto","currenciesAccepted":"BRL",
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.1","reviewCount":"549"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ===== CABEÇALHO ===== -->
+<header class="site-header" id="siteHeader">
+  <div class="topbar escuro">
+    <div class="wrap topbar-in">
+      <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> SCLRN 706, Bloco B, Loja 51 — Asa Norte, Brasília</span>
+      <span class="tb-dir">
+        <a href="tel:+556139622422">☏ (61) 3962-2422</a>
+        <a href="https://wa.me/5561984169151" target="_blank" rel="noopener" class="tb-whats">WhatsApp (61) 98416-9151</a>
+        <a href="#loja">A loja</a>
+      </span>
+    </div>
+  </div>
+  <div class="hdr-fixo">
+    <div class="cabecalho">
+      <div class="wrap cab-in">
+        <button type="button" class="btn-menu" id="btnMenu" aria-label="Abrir menu de departamentos" aria-controls="megaMenu" aria-expanded="false"></button>
+        <a href="#" class="brand" aria-label="autoPeçasX, página inicial">
+          <span class="brand-nome">autoPeças<b>X</b></span>
+          <span class="brand-sub">Duauto Autopeças · Asa Norte</span>
+        </a>
+        <form class="busca-topo" id="buscaTopo" role="search" autocomplete="off">
+          <label for="buscaTopoInput" class="sr">Buscar peças</label>
+          <input id="buscaTopoInput" type="search" placeholder="Busque por peça, código ou referência original">
+          <button type="submit" aria-label="Buscar"></button>
+        </form>
+        <nav class="nav-acoes" aria-label="Conta e carrinho">
+          <a href="#admin" id="adminLink" class="nav-link" hidden>Painel</a>
+          <a href="#conta" class="nav-ico" id="contaBtn"><span class="ni" data-ico="usuario"></span><span><small>Olá,</small><b id="contaLink">Entrar</b></span></a>
+          <a href="#carrinho" id="cartBtn" class="cart-btn" aria-label="Carrinho, 0 itens"><span class="ni" data-ico="carrinho"></span><span class="badge" id="cartCount" hidden>0</span></a>
+        </nav>
+      </div>
+    </div>
+    <nav class="depbar escuro" aria-label="Departamentos">
+      <div class="wrap depbar-in">
+        <button type="button" class="dep-todos" id="btnDeps" aria-controls="megaMenu" aria-expanded="false">Todas as categorias</button>
+        <ul class="dep-links" id="depLinks"></ul>
+        <a class="dep-placa" href="#busca">Peças pelo modelo</a>
+      </div>
+      <div class="mega" id="megaMenu" hidden></div>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<div id="home">
+
+<!-- ===== BANNERS + BUSCA POR VEÍCULO ===== -->
+<section class="hero-loja">
+  <div class="wrap hero-grid">
+    <div class="banners" id="banners" aria-roledescription="carrossel" aria-label="Destaques da loja"></div>
+    <div class="placa-card" aria-labelledby="placaCardTit">
+      <span class="pc-kicker">Busca por veículo</span>
+      <h1 id="placaCardTit">Encontre as peças certas para o seu carro</h1>
+      <p class="muted">Escolha marca, modelo e ano e veja as peças de freios, suspensão, motor, óleos e fluidos para o seu veículo.</p>
+      <a class="btn btn-red btn-block" href="#busca" id="btnEscolherCarro">Escolher meu carro</a>
+      <p class="muted mini">Já sabe a peça? Busque pelo nome, código ou referência original no topo da página.</p>
+    </div>
+  </div>
+  <ul class="wrap vantagens">
+    <li><span class="ni" data-ico="loja"></span><div><b>Retire grátis na loja</b><small>Asa Norte, Brasília</small></div></li>
+    <li><span class="ni" data-ico="caminhao"></span><div><b>Entrega no DF e entorno</b><small>Frete calculado pelo CEP</small></div></li>
+    <li><span class="ni" data-ico="pix"></span><div><b>5% de desconto no Pix</b><small>ou boleto</small></div></li>
+    <li><span class="ni" data-ico="cartao"></span><div><b>Até 6x sem juros</b><small>no cartão (parcela mín. R$ 50)</small></div></li>
+    <li><span class="ni" data-ico="whatsapp"></span><div><b>Atendimento no WhatsApp</b><small>(61) 98416-9151</small></div></li>
+  </ul>
+</section>
+
+<!-- ===== DEPARTAMENTOS ===== -->
+<section class="bloco" id="departamentos">
+  <div class="wrap">
+    <div class="bloco-topo"><div><span class="eyebrow">Catálogo</span><h2>Compre por categoria</h2></div>
+      <a class="ver-todos" href="#busca">Buscar pelo modelo do carro</a></div>
+    <div class="deps-grid" id="depsGrid"></div>
+  </div>
+</section>
+
+<!-- ===== OFERTAS / DESTAQUES / MAIS VENDIDOS ===== -->
+<section class="bloco vitrine" id="ofertas" hidden>
+  <div class="wrap"><div class="bloco-topo"><div><span class="eyebrow">Promoções ativas</span><h2>Ofertas</h2></div></div>
+  <div class="trilho" id="trilhoOfertas"></div></div>
+</section>
+
+<!-- ===== BUSCA POR VEÍCULO (modelo) ===== -->
+<section class="bloco search" id="busca">
+  <div class="wrap">
+    <span class="eyebrow">Busca por veículo</span>
+    <h2>Peças pelo modelo do carro</h2>
+    <p class="lead">Escolha marca, modelo e ano (Tabela FIPE). Você pode corrigir motor e versão para a lista ficar mais precisa.</p>
+    <div class="finder-topo">
+      <div class="api-status" id="apiStatus"><i></i> Conectando à API FIPE…</div>
+    </div>
+    <div class="garagem-chips" id="garagemChips" hidden></div>
+    <form class="finder" id="finder">
+      <label>Marca <select id="marca" required></select></label>
+      <label class="span2">Modelo / versão <select id="modelo" required></select></label>
+      <label>Ano <select id="ano" required></select></label>
+      <button class="btn btn-red" type="submit">Buscar peças</button>
+    </form>
+    <div class="finder-msg" id="finderMsg" aria-live="polite"></div>
+    <div class="ficha" id="fichaVeiculo" aria-live="polite" hidden></div>
+
+    <div class="resultados-head" id="resultadosTopo">
+      <div class="veiculo" id="veiculoInfo" hidden></div>
+      <div class="busca-texto">
+        <input id="buscaTexto" type="search" placeholder="Filtrar por nome, código ou referência original — ex.: pastilha, APX-MO-1001">
+      </div>
+      <div class="tabs" id="catTabs"><button type="button" data-cat="" class="on">Todas <em></em></button></div>
+      <div class="filtros" id="filtros" hidden></div>
+    </div>
+    <div class="grid-prod" id="resultados" aria-live="polite"></div>
+    <div class="externos" id="externos" aria-live="polite" hidden></div>
+
+    <div class="entrega">
+      <div>
+        <span class="eyebrow">Entrega</span>
+        <h3>Calcule o frete pelo CEP</h3>
+        <p class="muted">O valor depende da distância da sua região até a loja: <b>até 5 km R$ 10</b> · <b>até 10 km R$ 15</b> · <b>acima de 10 km R$ 30</b>. Fora do DF e entorno, enviamos por transportadora.</p>
+      </div>
+      <form id="cepForm" class="cep-form">
+        <input id="cep" inputmode="numeric" placeholder="00000-000" aria-label="CEP para calcular a entrega" required>
+        <button class="btn btn-ghost" type="submit">Calcular</button>
+      </form>
+      <div id="cepOut" class="cep-out" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MONTAGEM NO SCROLL ===== -->
+<section id="montagem" class="escuro" aria-label="Animação: as peças se montam enquanto você rola a página">
+  <span id="topo"></span>
+  <div class="stage">
+    <div class="floor" id="floor"></div>
+    <div class="heads">
+      <div class="head intro" data-from="0" data-to=".09">
+        <span class="kicker">Asa Norte · Brasília</span>
+        <h2 class="h1">Cada peça <em>no lugar certo</em></h2>
+        <p>Role a página e veja o conjunto se montar: freios, suspensão e motor em um só endereço.</p>
+      </div>
+      <div class="head" data-from=".09" data-to=".35">
+        <span class="kicker">01 — Freios</span>
+        <h2 class="h1">Peças de <em>freio</em></h2>
+        <p>Discos, pastilhas e fluidos com aplicação por veículo.</p>
+      </div>
+      <div class="head" data-from=".35" data-to=".53">
+        <span class="kicker">02 — Suspensão</span>
+        <h2 class="h1">Peças de <em>suspensão</em></h2>
+        <p>Bieletas, buchas, amortecedores e componentes de direção.</p>
+      </div>
+      <div class="head" data-from=".53" data-to=".83">
+        <span class="kicker">03 — Motor</span>
+        <h2 class="h1">Motor e <em>filtragem</em></h2>
+        <p>Filtros de ar, óleo, combustível e cabine, óleos, aditivos e arrefecimento.</p>
+      </div>
+      <div class="head final" data-from=".85" data-to="1.01">
+        <span class="kicker">Tudo se encaixa</span>
+        <h2 class="h1">autoPeças<em>X</em></h2>
+        <p>Compre online e retire na loja ou receba em casa.</p>
+        <div class="cta"><a class="btn btn-red" href="#busca">Escolher meu carro</a><a class="btn btn-ghost" href="#departamentos">Ver categorias</a></div>
+      </div>
+    </div>
+    <div class="box" id="box" aria-hidden="true"></div>
+    <div class="steps" id="steps">
+      <span data-s="1">Freios</span>
+      <span data-s="2">Suspensão</span>
+      <span data-s="3">Motor</span>
+    </div>
+    <div class="hint" id="hint" aria-hidden="true">Role para montar<i></i></div>
+  </div>
+</section>
+
+<!-- ===== REDE ÂNCORA ===== -->
+<section class="bloco" id="rede-ancora">
+  <div class="wrap ancora">
+    <div class="ancora-card">
+      <div class="ancora-logo"><img src="img/ancora.webp" alt="Logotipo da Rede Âncora" width="260" height="80" loading="lazy"></div>
+      <p>Rede Âncora</p>
+      <div class="pieces">
+        <img src="img/filtro-ar.webp" alt="" loading="lazy">
+        <img src="img/filtro-comb.webp" alt="" loading="lazy">
+        <img src="img/filtro-cabine.webp" alt="" loading="lazy">
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Variedade</span>
+      <h2>Não achou a peça no site?</h2>
+      <p class="lead">O catálogo on-line está crescendo. A loja trabalha com um mix muito maior do que o publicado aqui — inclusive itens da Rede Âncora. Fale com a gente informando a peça e o veículo que a equipe confere a aplicação e a disponibilidade.</p>
+      <div class="feats">
+        <div class="feat"><b>01</b><div><h4>Aplicação conferida</h4><span>No site, só aparece para o seu carro a peça com aplicação cadastrada. Na dúvida, a equipe confirma antes da venda.</span></div></div>
+        <div class="feat"><b>02</b><div><h4>Preço e estoque da loja</h4><span>Os valores do site são os da unidade Asa Norte.</span></div></div>
+        <div class="feat"><b>03</b><div><h4>Peça sob consulta</h4><span>Envie placa ou modelo pelo WhatsApp e receba a cotação.</span></div></div>
+      </div>
+      <a class="btn btn-red" href="https://wa.me/5561984169151?text=Ol%C3%A1!%20N%C3%A3o%20encontrei%20uma%20pe%C3%A7a%20no%20site." target="_blank" rel="noopener">Consultar uma peça no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ATENDIMENTO / COMO COMPRAR ===== -->
+<section class="bloco" id="atendimento">
+  <div class="wrap">
+    <div class="bloco-topo"><div><span class="eyebrow">Atendimento</span><h2>Como comprar</h2></div></div>
+    <div class="how">
+      <div><h4>Encontre</h4><p>Pelo modelo do veículo, pelo código da peça, pela referência original ou pelo nome.</p></div>
+      <div><h4>Pague</h4><p>No site, com Pix (5% de desconto), cartão em até 6x sem juros ou boleto. Ou finalize pelo WhatsApp.</p><div class="pay"><span>Pix</span><span>Cartão</span><span>Boleto</span></div></div>
+      <div><h4>Retire ou receba</h4><p>Retire grátis na loja da Asa Norte ou receba no endereço, e acompanhe o pedido pelo site.</p></div>
+    </div>
+    <div class="atend-cards">
+      <a class="atend" href="https://wa.me/5561984169151" target="_blank" rel="noopener"><span class="ni" data-ico="whatsapp"></span><div><b>WhatsApp</b><small>(61) 98416-9151</small></div></a>
+      <a class="atend" href="tel:+556139622422"><span class="ni" data-ico="telefone"></span><div><b>Telefone</b><small>(61) 3962-2422</small></div></a>
+      <a class="atend" href="#loja"><span class="ni" data-ico="local"></span><div><b>Loja</b><small>SCLRN 706, Bl. B, Loja 51</small></div></a>
+      <a class="atend" href="#conta"><span class="ni" data-ico="caminhao"></span><div><b>Meus pedidos</b><small>Acompanhe a entrega</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LOJA ===== -->
+<section class="bloco store" id="loja">
+  <div class="wrap">
+    <span class="eyebrow">Nossa loja</span>
+    <h2>Unidade Asa Norte</h2>
+    <div class="store-grid">
+      <div class="store-card">
+        <h3>Duauto Autopeças</h3>
+        <div class="rating">
+          <strong>4,1</strong>
+          <div><div class="stars" aria-hidden="true">★★★★☆</div><small>549 avaliações no Google</small></div>
+        </div>
+        <div class="info">
+          <div><i>⌖</i><div><small>Endereço</small>SCLRN 706, Bloco B, Loja 51 — Asa Norte, Brasília - DF<br>CEP 70740-512</div></div>
+          <div><i>☏</i><div><small>Telefone</small><a href="tel:+556139622422">(61) 3962-2422</a></div></div>
+          <div><i>✆</i><div><small>WhatsApp</small><a href="https://wa.me/5561984169151" target="_blank" rel="noopener">(61) 98416-9151</a></div></div>
+          <div><i>◷</i><div><small>Horário</small>Abre às 08:00 — <a href="https://maps.google.com/?cid=7034646684554303257" target="_blank" rel="noopener">confira o horário do dia no Google</a></div></div>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa: Duauto Autopeças, SCLRN 706 Bloco B Loja 51, Asa Norte" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Duauto+Autope%C3%A7as,+SCLRN+706+Bloco+B+Loja+51,+Asa+Norte,+Bras%C3%ADlia+-+DF,+70740-512&z=17&hl=pt-BR&output=embed"></iframe>
+        </div>
+        <a class="mapa-link" href="https://maps.google.com/?cid=7034646684554303257" target="_blank" rel="noopener">⌖ Abrir a loja no Google Maps</a>
+      </div>
+      <div class="store-card store-card-2">
+        <div>
+          <blockquote>Loja excelente, ótimos vendedores, preços muito bons.</blockquote>
+          <div class="quote-src">Avaliação de cliente no Google</div>
+        </div>
+        <div class="tags"><span>Entrega</span><span>Pronta entrega</span><span>Freios</span><span>Suspensão</span><span>Motor</span><span>Regulagem</span></div>
+        <div class="store-actions">
+          <a class="btn btn-red" href="https://wa.me/5561984169151" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=SCLRN+706+Bloco+B+Loja+51+-+Asa+Norte,+Bras%C3%ADlia+-+DF,+70740-512" target="_blank" rel="noopener">Como chegar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<div id="view" hidden></div>
+</main>
+
+<!-- ===== RODAPÉ ===== -->
+<footer class="rodape escuro">
+  <div class="wrap rodape-grid">
+    <div>
+      <a href="#" class="brand"><span class="brand-nome">autoPeças<b>X</b></span><span class="brand-sub">Duauto Autopeças · Asa Norte</span></a>
+      <p class="muted mini">Loja de autopeças em Brasília. Peças para carros, utilitários, caminhões e ônibus, com busca pelo modelo do veículo.</p>
+      <div class="pay"><span>Pix</span><span>Cartão de crédito</span><span>Boleto</span></div>
+    </div>
+    <nav aria-label="Categorias"><h4>Categorias</h4><ul id="rodapeDeps"></ul></nav>
+    <nav aria-label="Institucional"><h4>Institucional</h4><ul>
+      <li><a href="#loja">Nossa loja</a></li><li><a href="#rede-ancora">Rede Âncora</a></li>
+      <li><a href="#privacidade">Política de Privacidade</a></li><li><a href="#" id="linkCookies">Cookies</a></li></ul></nav>
+    <nav aria-label="Minha conta"><h4>Minha conta</h4><ul>
+      <li><a href="#conta">Entrar / meus pedidos</a></li><li><a href="#carrinho">Carrinho</a></li><li><a href="#busca">Minha garagem</a></li></ul></nav>
+    <div><h4>Atendimento</h4>
+      <p class="mini">SCLRN 706, Bloco B, Loja 51<br>Asa Norte, Brasília - DF · 70740-512</p>
+      <p class="mini"><a href="tel:+556139622422">(61) 3962-2422</a><br><a href="https://wa.me/5561984169151" target="_blank" rel="noopener">WhatsApp (61) 98416-9151</a></p>
+      <p class="mini muted">Abre às 08:00</p>
+    </div>
+  </div>
+  <div class="wrap rodape-fim">
+    <span>© 2026 Duauto Autopeças · autoPeçasX</span>
+    <span>Projeto acadêmico · Lucas Henrique &amp; Filipe Batista</span>
+  </div>
+</footer>
+
+<a class="whats-flutuante" id="whatsFlutuante" href="https://wa.me/5561984169151" target="_blank" rel="noopener" aria-label="Atendimento pelo WhatsApp"></a>
+
+<!-- biblioteca de QR code para o Pix (cdnjs) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+<!-- configuração e dados -->
+<script src="js/config.js" defer></script>
+<script src="js/data/icones.js" defer></script>
+<script src="js/data/catalogo.js" defer></script>
+<script src="js/data/veiculosFallback.js" defer></script>
+<script src="js/data/regioesDF.js" defer></script>
+<script src="js/data/fipeLocal.js" defer></script>
+<!-- serviços: integrações e regras de negócio -->
+<script src="js/services/http.js" defer></script>
+<script src="js/services/precos.js" defer></script>
+<script src="js/services/fipeService.js" defer></script>
+<script src="js/services/cepService.js" defer></script>
+<script src="js/services/freteService.js" defer></script>
+<script src="js/services/placaService.js" defer></script>
+<script src="js/services/pagamentoService.js" defer></script>
+<script src="js/services/catalogoService.js" defer></script>
+<script src="js/services/linhaVeiculoService.js" defer></script>
+<script src="js/store.js" defer></script>
+<script src="js/services/pedidoService.js" defer></script>
+<!-- interface -->
+<script src="js/ui.js" defer></script>
+<script src="js/router.js" defer></script>
+<script src="js/views/produto.js" defer></script>
+<script src="js/views/carrinho.js" defer></script>
+<script src="js/views/checkout.js" defer></script>
+<script src="js/views/pedido.js" defer></script>
+<script src="js/views/conta.js" defer></script>
+<script src="js/views/adminProdutos.js" defer></script>
+<script src="js/views/admin.js" defer></script>
+<script src="js/views/privacidade.js" defer></script>
+<script src="js/montagem.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

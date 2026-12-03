@@ -1,0 +1,4 @@
+.env
+.ml-token.json
+node_modules/
+scripts/.fipe-progresso.json
