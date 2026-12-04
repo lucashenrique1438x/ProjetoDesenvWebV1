@@ -1,6 +1,7 @@
 # autoPeçasX — frontend
 
 **Acesse a aplicação:** [https://projeto-desenv-web-v1.vercel.app/](https://projeto-desenv-web-v1.vercel.app/)
+Documentação/Arquitetura do projeto: https://docs.google.com/document/d/1xXZTjSMgIDV00fyACa1j-Xqf3mYofCFKyfNAPARNT4I/edit?usp=sharing
 
 E-commerce de autopeças integrado à loja física (Duauto Autopeças, Asa Norte, Brasília).
 Projeto acadêmico de Desenvolvimento Web: Lucas Henrique e Filipe Batista.
